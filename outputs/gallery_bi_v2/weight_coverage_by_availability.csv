@@ -1,0 +1,41 @@
+﻿site,scope,scope_observed,products,weight_known,weight_unknown,coverage_percent,needs_extraction_review,missing_reasons_json,unit_anomaly_products
+taj,all,True,1272,1270,2,99.8,False,"{""weight_not_observed_in_saved_page"": 2}",0
+taj,in_stock,True,658,658,0,100.0,False,{},0
+taj,out_of_stock,True,347,346,1,99.7,False,"{""weight_not_observed_in_saved_page"": 1}",0
+taj,made_to_order,True,0,0,0,,False,{},0
+avanegare,all,True,241,238,3,98.8,False,"{""weight_not_observed_in_saved_page"": 3}",0
+avanegare,in_stock,True,217,214,3,98.6,False,"{""weight_not_observed_in_saved_page"": 3}",0
+avanegare,out_of_stock,True,24,24,0,100.0,False,{},0
+avanegare,made_to_order,True,0,0,0,,False,{},0
+eli,all,True,3010,3009,1,100.0,False,"{""weight_not_observed_in_html"": 1}",13
+eli,in_stock,True,3010,3009,1,100.0,False,"{""weight_not_observed_in_html"": 1}",13
+eli,out_of_stock,False,,,,,True,{},0
+eli,made_to_order,False,,,,,True,{},0
+saatchi,all,True,2136,2096,40,98.1,False,"{""weight_not_observed_in_saved_page"": 40}",0
+saatchi,in_stock,True,726,702,24,96.7,False,"{""weight_not_observed_in_saved_page"": 24}",0
+saatchi,out_of_stock,True,0,0,0,,False,{},0
+saatchi,made_to_order,True,1410,1394,16,98.9,False,"{""weight_not_observed_in_saved_page"": 16}",0
+kia,all,True,7611,7592,19,99.8,False,"{""weight_not_observed_in_saved_page"": 1}",0
+kia,in_stock,True,729,729,0,100.0,False,{},0
+kia,out_of_stock,True,0,0,0,,False,{},0
+kia,made_to_order,True,6882,6863,19,99.7,False,"{""weight_not_observed_in_saved_page"": 1}",0
+parasteh,all,True,7382,7372,10,99.9,False,"{""weight_not_observed_in_saved_page"": 10}",0
+parasteh,in_stock,True,6676,6666,10,99.9,False,"{""weight_not_observed_in_saved_page"": 10}",0
+parasteh,out_of_stock,True,91,91,0,100.0,False,{},0
+parasteh,made_to_order,True,0,0,0,,False,{},0
+doris,all,True,4728,4725,3,99.9,False,"{""weight_not_observed_in_saved_page"": 3}",0
+doris,in_stock,True,781,780,1,99.9,False,"{""weight_not_observed_in_saved_page"": 1}",0
+doris,out_of_stock,True,3945,3945,0,100.0,False,{},0
+doris,made_to_order,True,0,0,0,,False,{},0
+hematite,all,True,6341,824,5517,13.0,True,"{""weight_options_empty_out_of_stock"": 5517}",0
+hematite,in_stock,True,824,824,0,100.0,False,{},0
+hematite,out_of_stock,True,5517,0,5517,0.0,True,"{""weight_options_empty_out_of_stock"": 5517}",0
+hematite,made_to_order,True,0,0,0,,False,{},0
+mio,all,True,9138,3472,5666,38.0,True,"{""weight_not_observed_in_saved_page"": 13, ""weight_not_observed_in_saved_page_out_of_stock"": 5653}",0
+mio,in_stock,True,800,787,13,98.4,False,"{""weight_not_observed_in_saved_page"": 13}",0
+mio,out_of_stock,True,8338,2685,5653,32.2,True,"{""weight_not_observed_in_saved_page_out_of_stock"": 5653}",0
+mio,made_to_order,True,0,0,0,,False,{},0
+ora,all,True,262,262,0,100.0,False,{},0
+ora,in_stock,True,229,229,0,100.0,False,{},0
+ora,out_of_stock,True,33,33,0,100.0,False,{},0
+ora,made_to_order,True,0,0,0,,False,{},0

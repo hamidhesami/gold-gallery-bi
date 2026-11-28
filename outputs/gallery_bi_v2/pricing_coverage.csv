@@ -1,0 +1,11 @@
+﻿site,eligible_products,price_observed,weight_observed,site_gold_rate_observed,declared_wage_observed,effective_premium_products,effective_premium_coverage_percent,gold_rate_sources_json,wage_sources_json,premium_sources_json
+taj,1272,1005,1270,1270,0,658,51.7,"{""saved_page_rate"": 1270}",{},"{""same_product_snapshot"": 658}"
+avanegare,241,241,238,241,0,232,96.3,"{""product_snapshot"": 241}",{},"{""aligned_variant"": 172, ""same_product_snapshot"": 60}"
+eli,3010,3008,3009,3010,3000,3000,99.7,"{""saved_page_rate"": 3010}","{""saved_branch_table_declared"": 3000}","{""saved_branch_table_aligned"": 3000}"
+saatchi,2136,2088,2096,2096,2096,694,32.5,"{""product_snapshot"": 2096}","{""same_product_price_panel"": 2096}","{""same_product_snapshot"": 694}"
+kia,7611,7592,7592,7611,7611,729,9.6,"{""product_snapshot"": 7611}","{""same_product_attribute"": 7611}","{""aligned_variant"": 12, ""same_product_snapshot"": 717}"
+parasteh,7382,7066,7372,7382,76,7056,95.6,"{""saved_page_site_base"": 7382}","{""same_product_wc_store_tag"": 76}","{""aligned_variant"": 216, ""same_product_snapshot"": 6840}"
+doris,4728,4726,4725,4726,781,780,16.5,"{""product_snapshot"": 4726}","{""aligned_variant_declared"": 781}","{""aligned_variant"": 780}"
+hematite,6341,4375,824,6341,6341,804,12.7,"{""same_page_site_rate"": 6341}","{""published_attribute"": 6341}","{""same_selected_variant"": 804}"
+mio,9138,9135,3472,9135,0,788,8.6,"{""saved_page_rate"": 9135}",{},"{""same_product_snapshot"": 788}"
+ora,262,262,262,262,262,229,87.4,"{""product_snapshot"": 262}","{""same_product_structured"": 262}","{""aligned_variant"": 229}"

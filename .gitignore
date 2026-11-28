@@ -1,0 +1,46 @@
+.DS_Store
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+node_modules/
+.artifact-runtime/
+.pptx-build/
+
+# Raw crawl data and local databases are intentionally excluded.
+gallery_databases/
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+*.db
+*.raw
+*.log
+
+# Generated artifacts; only the checked-in demo files are allowed.
+outputs/**
+!outputs/gallery_bi_v2/
+outputs/gallery_bi_v2/**
+!outputs/gallery_bi_v2/gallery_comparison_report.html
+!outputs/gallery_bi_v2/coverage_summary.csv
+!outputs/gallery_bi_v2/pricing_coverage.csv
+!outputs/gallery_bi_v2/weight_coverage_by_availability.csv
+
+# Office/media files belong in releases or external artifact storage.
+*.xlsx
+*.xls
+*.docx
+*.pptx
+*.pdf
+*.gif
+*.png
+*.jpg
+*.jpeg
+*.inspect.ndjson
+formula-errors.ndjson

@@ -1,0 +1,19 @@
+﻿sort_order,product_type,label_fa,scope
+1,set,سرویس و ست,jewelry
+2,half_set,نیم‌ست,jewelry
+3,chain,زنجیر,jewelry
+4,bangle,النگو و تک‌پوش,jewelry
+5,pendant,پلاک و آویز گردنبند,jewelry
+6,necklace,گردنبند,jewelry
+7,bracelet,دستبند,jewelry
+8,ring,انگشتر و حلقه,jewelry
+9,earring,گوشواره,jewelry
+10,piercing,پیرسینگ و ایرکاف,jewelry
+11,watch_charm,آویز ساعت,jewelry
+12,anklet,پابند,jewelry
+13,other_jewelry,سایر زیورآلات و اکسسوری,jewelry
+14,brooch,سنجاق سینه و پین,jewelry
+15,keychain,جاکلیدی,jewelry
+16,unknown,نوع نامشخص,review
+17,bullion,شمش و طلای آب‌شده,separate
+18,non_jewelry,غیرزیورآلات/کارت هدیه,separate

@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -e ".[dev]"
+      - run: python -m compileall -q src crawlers dashboard scripts
+      - run: pytest
+      - name: Reject raw or secret-prone artifacts
+        run: |
+          if find . -type f \( -name '*.sqlite3' -o -name '*.sqlite3-wal' -o -name '*.raw' -o -name '.env' \) | grep -q .; then
+            echo 'Raw database, raw response, or .env file is tracked.' >&2
+            exit 1
+          fi

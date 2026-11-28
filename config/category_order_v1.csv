@@ -1,0 +1,25 @@
+﻿sort_order,category_id,display_fa,scope
+1,set,سرویس,jewelry
+2,bangle,تکپوش و النگو,jewelry
+3,economic_gold,طلای اقتصادی یا کم‌اجرت,jewelry
+4,chain,زنجیر طلا,jewelry
+5,necklace,گردنبند,jewelry
+6,bracelet,دستبند,jewelry
+7,ring,انگشتر,jewelry
+8,anklet,پابند,jewelry
+9,half_set,نیم‌ست,jewelry
+10,earring,گوشواره,jewelry
+11,plaque,پلاک,jewelry
+12,watch_charm,آویز ساعت,jewelry
+13,piercing,پیرسینگ,jewelry
+14,child_gold,طلای کودک,jewelry
+15,leather_bracelet,دستبند چرمی,jewelry
+16,cord_gold_bracelet,دستبند بند و طلا,jewelry
+17,accessory,اکسسوری,jewelry
+18,bundle,باندل,jewelry
+19,gold_keychain,جاکلیدی طلا,jewelry
+20,gold_bar,شمش,separate
+21,ring_set,حلقه ست,jewelry
+22,long_necklace,رولباسی,jewelry
+23,other_gold_jewelry,سایر مصنوعات طلا,jewelry
+24,uncategorized,دسته نامشخص,review

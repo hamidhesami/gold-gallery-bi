@@ -1,0 +1,5 @@
+beautifulsoup4>=4.12,<5
+httpx>=0.28,<1
+lxml>=5,<7
+playwright>=1.50,<2
+requests>=2.31,<3
